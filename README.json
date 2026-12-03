@@ -19,8 +19,8 @@
                     "id": 72453516,
                     "language": "PHP",
                     "license": "GPL-3.0",
-                    "last_commit": "2026-12-01T23:59:47Z",
-                    "open_issues": 153,
+                    "last_commit": "2026-12-02T22:32:02Z",
+                    "open_issues": 151,
                     "owner": "wp-graphql",
                     "repo": "wp-graphql",
                     "stars": 3798,
@@ -1086,7 +1086,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T05:01:26.715Z",
+    "last_updated": "2026-12-03T09:27:46.194Z",
     "original_repository_info": {
       "archived": false,
       "description": "An awesome list of resources about WordPress as a headless CMS with Gatsby",
