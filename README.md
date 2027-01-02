@@ -80,16 +80,16 @@ List of useful plugins to make WordPress and Gatsby work together. Ordered alpha
 
 #### Essential Plugins
 
-* [WPGraphQL](https://github.com/wp-graphql/wp-graphql) ⭐ 3,798 | 🐛 151 | 🌐 PHP | 📅 2026-12-02 - [Documentation](https://docs.wpgraphql.com/) - WPGraphQL brings the power of GraphQL to your WordPress site.
+* [WPGraphQL](https://github.com/wp-graphql/wp-graphql) ⭐ 3,801 | 🐛 179 | 🌐 PHP | 📅 2026-12-31 - [Documentation](https://docs.wpgraphql.com/) - WPGraphQL brings the power of GraphQL to your WordPress site.
 * [WPGatsby](https://wordpress.org/plugins/wp-gatsby/) - This plugin configures your WordPress site to be an optimized source for Gatsby.
 
 #### WPGraphQL Extensions
 
-* [WPGraphQL JWT Authentication](https://github.com/wp-graphql/wp-graphql-jwt-authentication) ⭐ 362 | 🐛 65 | 🌐 PHP | 📅 2026-03-13 - Extends the WPGraphQL plugin to provide authentication using JWT (JSON Web Tokens).
+* [WPGraphQL JWT Authentication](https://github.com/wp-graphql/wp-graphql-jwt-authentication) ⭐ 361 | 🐛 65 | 🌐 PHP | 📅 2026-03-13 - Extends the WPGraphQL plugin to provide authentication using JWT (JSON Web Tokens).
 * [WPGraphQL Gutenberg](https://github.com/pristas-peter/wp-graphql-gutenberg) ⭐ 305 | 🐛 67 | 🌐 PHP | 📅 2024-08-22 - Exposes Gutenberg blocks to the WPGraphQL API.
 * [WPGraphQL Cors](https://github.com/funkhaus/wp-graphql-cors) ⭐ 125 | 🐛 3 | 🌐 PHP | 📅 2023-10-03 - This FREE plugin from @kidunot89 and @byfunkhaus claims to enable authentication with WPGraphQL to “just work” by allowing you to set CORS headers that GraphQL will accept, which means WordPress default auth cookies can be accepted.
 * [WPGraphQL Meta Query](https://github.com/wp-graphql/wp-graphql-meta-query) ⭐ 58 | 🐛 19 | 🌐 PHP | 📅 2024-06-14 - Adds Meta\_Query support to the WPGraphQL Plugin for postObject query args.
-* [WPGraphQL Lock](https://github.com/valu-digital/wp-graphql-lock) ⭐ 25 | 🐛 1 | 🌐 PHP | 📅 2026-03-18 - Enables query locking for WPGraphQL by implementing persisted GraphQL queries.
+* [WPGraphQL Lock](https://github.com/valu-digital/wp-graphql-lock) ⭐ 24 | 🐛 1 | 🌐 PHP | 📅 2026-03-18 - Enables query locking for WPGraphQL by implementing persisted GraphQL queries.
 * [WPGraphQL Send Email](https://github.com/ashhitch/wp-graphql-send-mail) ⭐ 23 | 🐛 8 | 🌐 PHP | 📅 2026-05-15 - This FREE plugin from @Ash\_Hitchcock allows you to send emails via a simple mutation. Includes the abilitty to restrict sending to trusted origins.
 * [WPGraphQL Meta](https://github.com/roborourke/wp-graphql-meta) ⭐ 21 | 🐛 2 | 🌐 PHP | 📅 2021-04-03 - This FREE plugin from @robertorourke exposes meta registered via the WordPress register\_meta API to WPGraphQL.
 * [WPGraphQL Persisted Queries](https://github.com/Quartz/wp-graphql-persisted-queries) ⭐ 21 | 🐛 0 | 🌐 PHP | 📅 2019-09-18 - This FREE plugin from @qz adds the ability to use Persisted Queries with WPGraphQL.
@@ -100,21 +100,21 @@ List of useful plugins to make WordPress and Gatsby work together. Ordered alpha
 
 **Extensions for that use other plugins with WPGraphQL**
 
-* [WPGraphQL for WooCommerce](https://github.com/wp-graphql/wp-graphql-woocommerce) ⭐ 712 | 🐛 22 | 🌐 PHP | 📅 2026-11-02 - This FREE plugin exposes WooCommerce data to WPGraphQL allowing you to interact with your store’s data via GraphQL Queries and mutations.
+* [WPGraphQL for WooCommerce](https://github.com/wp-graphql/wp-graphql-woocommerce) ⭐ 716 | 🐛 23 | 🌐 PHP | 📅 2026-11-02 - This FREE plugin exposes WooCommerce data to WPGraphQL allowing you to interact with your store’s data via GraphQL Queries and mutations.
 * [WPGraphQL for Advanced Custom Fields](https://github.com/wp-graphql/wp-graphql-acf) ⚠️ Archived - Exposes Advanced Custom Fields to the WPGraphQL Schema.
-* [WPGraphQL for SEOPress](https://github.com/ashhitch/wp-graphql-yoast-seo) ⭐ 231 | 🐛 22 | 🌐 PHP | 📅 2026-11-04 - This FREE plugin from @moon\_meister exposes data managed by SEOPress to the WPGraphQL Schema, allowing for SEO data to be used in your headless applications.
-* [WPGraphQl Yoast SEO Plugin](https://github.com/ashhitch/wp-graphql-yoast-seo) ⭐ 231 | 🐛 22 | 🌐 PHP | 📅 2026-11-04 - Exposes Yoast SEO data to the WPGraphQL Plugin.
-* [WPGraphQL for Gravity Forms](https://github.com/harness-software/wp-graphql-gravity-forms) ⭐ 177 | 🐛 53 | 🌐 PHP | 📅 2026-09-19 - This FREE plugin from @KellenMace of @harness\_up exposes @gravityforms data to WPGraphQL, allowing you to query for forms, fields, entries, and more.
-* [WPGraphQL Polylang Extension](https://github.com/valu-digital/wp-graphql-polylang) ⭐ 149 | 🐛 49 | 🌐 PHP | 📅 2026-11-20 - Extends WPGraphQL schema with language data from the Polylang plugin.
+* [WPGraphQL for SEOPress](https://github.com/ashhitch/wp-graphql-yoast-seo) ⭐ 231 | 🐛 25 | 🌐 PHP | 📅 2026-12-25 - This FREE plugin from @moon\_meister exposes data managed by SEOPress to the WPGraphQL Schema, allowing for SEO data to be used in your headless applications.
+* [WPGraphQl Yoast SEO Plugin](https://github.com/ashhitch/wp-graphql-yoast-seo) ⭐ 231 | 🐛 25 | 🌐 PHP | 📅 2026-12-25 - Exposes Yoast SEO data to the WPGraphQL Plugin.
+* [WPGraphQL for Gravity Forms](https://github.com/harness-software/wp-graphql-gravity-forms) ⭐ 176 | 🐛 10 | 🌐 PHP | 📅 2026-12-28 - This FREE plugin from @KellenMace of @harness\_up exposes @gravityforms data to WPGraphQL, allowing you to query for forms, fields, entries, and more.
+* [WPGraphQL Polylang Extension](https://github.com/valu-digital/wp-graphql-polylang) ⭐ 148 | 🐛 49 | 🌐 PHP | 📅 2026-11-20 - Extends WPGraphQL schema with language data from the Polylang plugin.
 * [WPGraphQL for Custom Post Type UI](https://github.com/wp-graphql/wp-graphql-custom-post-type-ui) ⭐ 86 | 🐛 3 | 🌐 PHP | 📅 2021-03-31 - This FREE plugin adds settings to Custom Post Type UI allowing you to set which Post Types and Taxonomies registered by CPTUI should display in the WPGraphQL Schema.
 * [WPGraphQL Content Blocks](https://github.com/Quartz/wp-graphql-content-blocks) ⭐ 82 | 🐛 6 | 🌐 PHP | 📅 2021-12-15 - This FREE plugin from the folks at QZ.com exposes a way to query HTML content from WordPress Posts and Pages as “Blocks” (not related to Gutenberg) to bring more structure to your queried content.
 * [WPGraphQL Gutenberg ACF](https://github.com/pristas-peter/wp-graphql-gutenberg-acf) ⭐ 61 | 🐛 15 | 🌐 PHP | 📅 2023-04-27 - Exposes ACF blocks through GraphQL
-* [WPGraphQL Tax Query](https://github.com/wp-graphql/wp-graphql-tax-query) ⭐ 55 | 🐛 17 | 🌐 PHP | 📅 2022-11-08 - Adds Tax\_Query support to the WPGraphQL Plugin for postObject query args (WP\_Query).
+* [WPGraphQL Tax Query](https://github.com/wp-graphql/wp-graphql-tax-query) ⭐ 54 | 🐛 17 | 🌐 PHP | 📅 2022-11-08 - Adds Tax\_Query support to the WPGraphQL Plugin for postObject query args (WP\_Query).
 * [WPGraphQL WPML](https://github.com/rburgst/wp-graphql-wpml) ⭐ 51 | 🐛 16 | 🌐 PHP | 📅 2023-03-22 - This FREE plugin from @rburgst extends the WPGraphQL schema with language data from the WPML plugin. In addition it turns off WPML default filters in order to be able to iterate over all posts regardless of language.
 * [WPGraphQL for BuddyPress](https://github.com/wp-graphql/wp-graphql-buddypress) ⭐ 42 | 🐛 10 | 🌐 PHP | 📅 2025-12-13 - This FREE plugin from @RenatoNascAlves exposes BuddyPress data to WPGraphQL.
 * [WPGraphQL for FacetWP](https://github.com/hsimah-services/wp-graphql-facetwp) ⭐ 35 | 🐛 5 | 🌐 PHP | 📅 2025-06-07 - This FREE plugin from @hsimah exposes filters on WPGraphQL queries to allow for faceted search with FacetWP.
 * [WPGraphQL for Metabox](https://github.com/hsimah-services/wp-graphql-metabox) ⭐ 28 | 🐛 8 | 🌐 PHP | 📅 2025-01-10 - This FREE plugin from @hsimah exposes fields registered using the popular <http://MetaBox.io> to the WPGraphQL Schema.
-* [WPGraphQL for Carbon Fields](https://github.com/matepaiva/wp-graphql-crb) ⭐ 24 | 🐛 2 | 🌐 PHP | 📅 2024-02-18 - This FREE plugin from @matepaiva exposes fields registered using Carbon Fields to the WPGraphQL Schema.
+* [WPGraphQL for Carbon Fields](https://github.com/matepaiva/wp-graphql-crb) ⭐ 24 | 🐛 1 | 🌐 PHP | 📅 2026-12-12 - This FREE plugin from @matepaiva exposes fields registered using Carbon Fields to the WPGraphQL Schema.
 * [WPGraphQL Enable All Post Types (DalkMania)](https://github.com/DalkMania/wp-graphql-cpt) ⭐ 16 | 🐛 0 | 🌐 PHP | 📅 2023-05-23 - This FREE plugin from @DalkMania automatically adds ALL registered post types to the WPGraphQL Schema.
 * [QL Search](https://github.com/funkhaus/ql-search) ⚠️ Archived - An extension that integrates SearchWP into WPGraphQL.
 * [WPGraphQL MB (MetaBox)](https://github.com/DalkMania/wp-graphql-mb) ⭐ 13 | 🐛 0 | 🌐 PHP | 📅 2022-05-10 - This FREE plugin from @DalkMania adds all registered metaboxes using [metabox.io](https://metabox.io/) to the WPGraphQL Schema.
@@ -170,7 +170,7 @@ List of paid courses.
 List of project starters, that you can clone and start building upon.
 
 * [Gatsby + Headless WordPress + Netlify Starter](https://github.com/justinwhall/gatsby-wordpress-netlify-starter) ⭐ 212 | 🐛 34 | 🌐 JavaScript | 📅 2023-01-11 - A Gatsby + WordPress starter for continuous deployment to Netlify.
-* [Gatsby Starter - WordPress Twenty Twenty](https://github.com/henrikwirth/gatsby-starter-wordpress-twenty-twenty) ⭐ 144 | 🐛 23 | 🌐 CSS | 📅 2022-12-13 - A port of the WordPress Twenty Twenty theme to Gatsby using the new gatsby-source-wordpress\@v4.
+* [Gatsby Starter - WordPress Twenty Twenty](https://github.com/henrikwirth/gatsby-starter-wordpress-twenty-twenty) ⭐ 143 | 🐛 23 | 🌐 CSS | 📅 2022-12-13 - A port of the WordPress Twenty Twenty theme to Gatsby using the new gatsby-source-wordpress\@v4.
 * [Gatsby + WPGraphQL Blog Example](https://github.com/wp-graphql/gatsby-wpgraphql-blog-example) ⚠️ Archived - Demo showing how to use WPGraphQL as the source for Gatsby Sites.
 * [Gatsby WordPress Starter Advanced](https://github.com/henrikwirth/gatsby-starter-wordpress-advanced) ⚠️ Archived - An advanced Gatsby + WordPress starter, that is built along a tutorial series and works with ACF flexible content fields to create content blocks/layouts.
 * [Gatsby Starter Blog](https://github.com/zeevo/gatsby-starter-wordpress-blog) ⭐ 7 | 🐛 2 | 🌐 JavaScript | 📅 2023-06-10 - Blog starter with enough features to be production ready out of the box.
@@ -198,4 +198,4 @@ related or neighboring rights to this work.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._
